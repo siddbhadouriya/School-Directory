@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 import Image from "next/image";
 
 // ✅ Helper function to fetch schools
@@ -36,6 +37,7 @@ export default async function ShowSchoolsPage() {
 
         {/* Schools Grid */}
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          
           {schools?.map((s: any) => (
             <div
               key={s.id}

@@ -56,6 +56,7 @@ export default function AddSchoolPage() {
       if (!res.ok) throw new Error(json.error || "Failed");
       setMessage("School added successfully!");
       reset();
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
     } catch (e: any) {
       setMessage(e.message || "Something went wrong");
     } finally {
